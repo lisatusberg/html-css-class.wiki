@@ -1,1 +1,233 @@
-Course Name: Web Design with HTML5 and CSS3 Course Number: DESIGN X455Number of Units: ( 2 ) semester unit in Design  Instructor Name: Lisa TusbergInstructor’s email: lisa.tusberg@berkeley.eduDay and class meeting time: Thursdays 6:30-9:30 PMRoom Number: 502  Semester and Year: Spring 2019School Address: 160 Spear Street, San Francisco, CACourse DescriptionThis course offers and introduction to HTML5, CSS3, and some exposure to JavaScript/jQuery to create a website. This course will have you applying Web Standards and mastering fundamentals of wireframing, prototyping, development, and deployment and best practices for usability and accessibility will be discussed. This course utilizes open source software but require students to acquire web hosting and domain name.Course ObjectiveThe objective of this course is to have students understand the Web Design and Development process and to build a complete site worthy of a portfolio piece. Students will begin with the research phase, then continue to wireframe, prototype, development, and finally deployment phases. Industry standard tools will be applied to this course including Sketch, Atom, GitHub, among others. As well we will progressively build out a final site over 10 weeks that will have students using HTML5 video, CSS transitions/transformations, responsive web design, browser development tools, site deployment, version control of code, and much more.Student Learning OutcomesUnderstand Document Object Model structureIntegrate CSS filesSemantic codingIdentify HTML accessibilityUnderstand and implement JavaScript/jQuery pluginsWireframe and Design multi page websitePrototype interactive website using SketchCode web pages to create a websiteLearn about website optimizations and performanceUnderstand document structureLearn deployment and version control with GitIntended AudienceThis course is intended for anyone interested in building their own website. The course will be very fast paced and hands-on with an emphasis of during further exploration outside of the classroom. The topics and implementation will be vast but taught in a smaller compartmentalized manner so students can feel confident and will be set up for success. The goal is to have a narrowly scoped project but open the possibilities of further learning experiences. No prior programming or knowledge required, just a basic understanding of the file system on your computer.Instructional MethodEach class will consist of a lecture, followed by in-class exercises on the lecture with weekly assignments that pertain to specific elements of the final project. Students will also be assigned to corresponding chapters in the textbook that will be the basis of each week's lecture. The course is taught in a PC lab but personal laptops (macOS) are equally welcome in the classroom.Required TextHTML & CSS Design and Build Websites by John DuckettPublished by John Wiley & Sons Inc.ISBN 978-1-118-00818-8http://www.htmlandcssbook.com/MaterialsAccess to a computer and internet accessAccess to web hosting. Github account. https://github.com/A Text editor, Atom will be preinstalled and highly encouraged https://atom.io/Access to the Sketch App: https://www.sketchapp.com/ (free one month trial)Use of the Abstract plugin https://sketchapphub.com/resource/abstract/Personal storage either physical or cloud basesProcess for EvaluationAssignments:         60%Weekly wireframe assignmentsPrototypeWeekly coding assignmentsParticipation:           10%Final Project:           30%GradingStudents will be expected to complete each homework assignment and each assignment should be ready for review the following week at the beginning of class. Assignments are critical to maintaining progress and project completion. Each assignment will be graded on completion and quality. Failure to complete final project, meaning online with hosting provider, will result in automatic failure of the course. Because of the nature of course complexity and content late work will not be accepted. AThe student’s work must reflect outstanding achievement both in quantity and quality. The work pursues concepts, techniques above and beyond the problem. The student must display exceptional attitude in critique participation, response to criticism, and professional conduct. The student’s ability to communicate and execute ideas must exhibit outstanding achievement. BThe student’s work must reflect above-average achievement both in quantity and quality. Student pursues ideas and suggestions presented in class and goes to extra effort to resolve required problems. The student must display a positive attitude in critique participation, response to criticism, and professional conduct. The student’s ability to communicate and execute ideas must exhibit above-average achievement.CThe student’s work must reflect an acceptable achievement both in quantity and quality, and all work must be completed as assigned. The student must display a positive attitude in critique participation, response to criticism and professional conduct. The student should exhibit an acceptable level of ability in communication and execution of ideas.DThe student’s work must reflect an average achievement both in quantity and quality, and partial work must be completed as assigned. The student displays an unsatisfactory attitude in critique participation, response to criticism and professional conduct. The student should exhibit an acceptable level of ability in communication and execution of ideas.FThe student’s work and attitude reflect an unsatisfactory level of achievement both in quantity and quality. The student exhibits an unsatisfactory ability to, communicate and execute ideas and a pattern of low productivity. The student’s attendance record may be unacceptable. The student’s lack of participation in critiques, poor response to criticism, and inappropriate professional conduct will result in a failing grade.AboutThis course will have you reimagine a bands/music groups website. You can pick any band as long as the following requirements are metMust have at least 3 albums producedMust have at least 3 music videos on YouTubeMust have a merchandise store with at least 5 items and at least 2 different categoriesYou will take this band or musisc groups and create a site containing the following pagesHomepage:Fullscreen background iamgeHTML5 fullscreen video (Bonus)About Page:x2 large paragraphs of textx2 listsTell me about the band I want to understand who they are and what they are aboutMedia Page:x8 thumbnail imagesImages must have a lightbox effectx3 embedded YouTube VideoDiscography Page:Must display 3 different albumsAlbum coverAlbum tracks with time stampAlbum details: Year released, Record Label, etc.Merch Store Page:x6 merch itemsx2 categories of itemsMust be able to filter itemsIf there is no product page for item(s), that item will need to have an "Out of Stock"/Disabled click stateProduct Page for an item (Bonus)Tour Dates Page:HTML Table of datesTable must contain the following for each eventTimeLocationWhere to buySupporting actsLink out to venue/bar/location/where to buyCourse ScheduleTime: 6:30pm - 9:30pm | Wednesdays | 9/5 - 11/7Course WorkWk 1: Intro/Code EditorHW: Plan out Site and begin Wire framesWk 2: HTML StructureHW: Create and link all pages with links and headersWk 3: CSSHW: Set up navigation menu with CSS StylesWk 4: FormattingHW: Custom text and imagesWk 5: Responsive Web DesignHW: Implement responsive grid systemWk 6: Presentation PrototypeHW: Complete Tour Dates and About PagesWk 7: Deployment/GitHub, setup hosting and put code on GitHubHW: Complete Homepage and Discography pagesWk 8: JavaScript & jQueryHW: Complete Merch Store, Product Detail, and Media pages. Build out any components requiring JavaScript (Mobile Menu, Filter, Sliders, Lightboxes, etc)Image Share LinkWk 9: Deploy Final Site in classHW: Finalize any remaining final project itemsWk 10: Final PresentationAtom Packages/ThemesAdding Packages and Themes to Atom can be done with the following:Maccmd + , > Install or Atom > Preferences > InstallSelect Packages Button or Themes Button next to the Search BarSearchWindowsctrl + , > Install or File > Preferences > InstallSelect Packages Button or Themes Button next to the Search BarSearchUseful Packagesatom-beautifyatom-live-serverautoclose-htmlfile-iconspigmentsminimapThis is a very pared-down list that will be most useful for class. There are over 7,000 packages available, so take some time to look up packages you might find useful and share with the class :).ThemesThemes are entirely optional and up to your taste.I used to useUI Theme: Atom MaterialSyntax Theme: Atom Material DarkCurrently I'm usingUI Theme: Atom Visual Studio CodeSyntax: Atom Material DarkClass OverviewWEEK 1: March 21Introductions: Meet your classmates. Introduce yourself and your neighbor to class. Overview of class format and expectations are reviewed.Lecture: Will be introduced to the final project and course overview.Web standards and specifications, where to get help and various resources available.Exercises: You will be introduced to Atom and plugins we will use for development. You will create a brand new site directory with .html page(s). Sketch App Demo.Code and save an .html page in a root folder using semantic markup. We begin with a text editor (Atom) and GitHub browser, to code our first HTML5 page.Homework: Identify the band in which you want to create a website.Research 10 websites that you like and tell the class why you like them.Create a GitHib Account and Repository for your website.Download Atom to use as your text editor.Create a basic HTML5 document using specified tags. View in different browsers.Wireframe in Sketch App: Homepage, About, and Discography - Design Low-Fidelity Wireframes focused on content. Focus on the importance of content and structure, and not the look and feel (this will come later). Explore: https://www.w3schools.com/html/default.asphttps://www.w3schools.com/css/default.aspStudent Learning Outcomes: Understand progressive enhancement as a best practice.Understand HTML5’s document structure.Resource links:https://www.w3schools.com/css/css_intro.asphttps://www.w3schools.com/html/html_intro.asphttps://www.w3schools.com/js/js_intro.asphttps://www.w3.org/standards/webdesign/accessibilityhttps://validator.w3.org/#validate_by_uri+with_optionsWEEK 2: March 28Lecture: Deep dive into HTML5 with structure, tags, layouts, text, images, and links. Optimizing images in Sketch for various devices - Android and iOS.Exercises: We will be implementing various HTML5 tags, import images, learning how to optimize images and learning about URLs and linking. (jpg, gif, png, optimal sizes for images)Homework: Create a Final Project Directory containing all required pages and links to all pages.Read Chapters 1,2 & 3Wireframe in Sketch App: Media, Merch, and Tour Dates.WEEK 3: April 4Lecture: CSS building blocks, working w/ style sheets, defining selectorsExercises:  Will be implementing CSS lecture componentsHomework: Start designing your website. You will need to take your wireframes and start designing High-Fidelity Mockups focused on brand, theme, images, fonts, colors.Homepage, About, and Discography pages.Read Chapters 4,5, & 6WEEK 4: April 11Lecture: Discuss custom text, layouts, grid systemsExercises: Understanding different ways to implement TextHomework: Read Chapters 7, 8, & 9Continue to refine and reiterate your prototypes.WEEK 5: April 18Lecture: Responsive web design with mobile-first development, and discuss prototyping, enhancements with CSS3, and using SketchExercises: We will be using CSS to create responsive elements and layouts.We will be using Sketch to create a small interactive projectHomework: Create a Sketch PrototypeRead Chapters 10, 11, & 12WEEK 6: April 25Present PrototypesLecture: HTML Tables and Listshttps://www.w3schools.com/html/html_tables.asphttps://www.w3schools.com/html/html_lists.aspHomework: Code out Tour Dates and About pageRead Chapters 13, 14, & 15WEEK 7: May 2Lecture: Version control systems and using Git.Discuss the deployment process and different protocols. HTML5 VideoExercises: Deploy our code to a GitHub repository and work with HTML5 videosHomework: Code Homepage and Discography pagesRead Chapters: 16, 17, & 18WEEK 8: May 9Lecture: Discuss JavaScript, jQuery, and web hostingExercises: Install Lightbox and Filtering pluginshttps://www.w3schools.com/howto/howto_js_lightbox.asphttps://jqueryui.com/demos/Homework: Code Merch Store and Media pages. Obtain web hosting service.Read Chapter 19WEEK 9: May 16Lecture: Discuss site deploymentExercises: We will be working on getting our sites deployed and onlineHomework: Make final adjustments to project and prepare to present for 5 - 7 minutesDiscuss website optimization and analysis. Mobile sites.WEEK 10: May 23Present Final Projects - Critique and discussion of how to create an optimal user experience. Analyze websites with GT Metrix, Google Page Speed Insights, Built Withhttps://gtmetrix.com/https://developers.google.com/speed/pagespeed/insights/https://developers.google.com/web/tools/lighthouse/#devtoolshttps://builtwith.com/https://imagecompressor.com/Helpful ResourcesMuch of the lectures and content for this course will involve utilizing the textbook. It is imperative you keep up with the reading assignments. Aside from the textbook here is a list of some very useful websitesCSS-TricksW3SchoolsCan I use…Ultimate CSS Gradient GeneratorMDN Web DocsFlexbox GuideHTML Cheat SheetCSS3 Cheat SheetFront End Checklisthttps://developers.google.com/web/tools/chrome-devtools/https://www.nngroup.com/articles/
+ 
+
+Course Name: Web Design with HTML5 and CSS3
+Course Number: DESIGN X455 
+Number of Units: ( 2 ) semester unit in Design
+Instructor Name: Lisa Tusberg
+Instructor’s email: lisa.tusberg@berkeley.edu
+Day and class meeting time: Thursdays 6:30-9:30 PM
+Room Number: 502
+Semester and Year: Spring 2019
+School Address: 160 Spear Street, San Francisco, CA 
+Phone Number: Please email instructor your questions.
+Required Course: In the Professional Program in Graphic Design
+Elective Course: In the Professional Program in UX Design
+Honor Code: 
+UC Berkeley Extension Honor Code: All members of the UC Berkeley Extension community are expected to act with honesty, integrity, and respect for others. For further information,please refer to:
+• Tips for Maintaining My Academic Integrity
+(http://extension.berkeley.edu/upload/academic_integrity.pdf)
+• UC Berkeley Extension Code of Student Conduct
+(http://extension.berkeley.edu/upload/studentconduct.pdf)
+
+Course Description
+
+This course offers and introduction to HTML5, CSS3, and some exposure to JavaScript/jQuery to create a website. This course will have you applying Web Standards and mastering fundamentals of wireframing, prototyping, development, and deployment and best practices for usability and accessibility will be discussed. This course utilizes open source software but require students to acquire web hosting and domain name. 
+
+Course Objective
+
+The objective of this course is to have students understand the Web design and development process and to build a complete site worthy of a portfolio piece. Students will begin with the research phase, then continue to wireframe, prototype, development, and finally deployment phases. Industry standard tools will be applied to this course including Sketch, Atom, GitHub, among others. As well we will progressively build out a final site over 10 weeks that will have students using HTML5 video, CSS transitions/transformations, responsive web design, browser development tools, site deployment, version control of code, and much more.
+
+
+ 
+
+Student Learning Outcomes
+
+●	Understand Document Object Model structure
+●	Integrate CSS files
+●	Semantic coding
+●	Identify HTML accessibility 
+●	Understand and implement JavaScript/jQuery plugins
+●	Wireframe and Design multi page website
+●	Prototype interactive website using Sketch
+●	Code web pages to create a website
+●	Learn about website optimizations and performance
+●	Understand document structure
+●	Learn deployment and version control with Git
+
+Intended Audience
+
+This course is intended for anyone interested in building their own website. The course will be very fast paced and hands on with an emphasis of during further exploration outside of the classroom. The topics and implementation will be vast but taught in a smaller compartmentalized manner so students can feel confident and will be setup for success. The goal is to have a narrow scoped project but open the possibilities of further learning experiences. No prior programming or knowledge required, just a basic understanding of the file system on your computer. 
+
+Prerequisites
+
+There are no prerequisites for this course.
+
+Instructional Method
+
+Each class will consist of a lecture, followed by in class exercises on the lecture with weekly assignments that pertain to specific elements of the final project. Students will also be assigned to corresponding chapters in the textbook that will be the basis of each weeks lecture. The course is taught in a PC lab but personal laptops (macOS) are equally welcome in the classroom. 
+
+ 
+
+Required Text
+
+HTML5 the missing manual, by Matthew McDonald, OREILLY
+Press: 2nd Edition (Copyright ©2014). ISBN-13: 978-1-4493-6326-0
+
+Materials
+
+●	Access to a computer and internet access
+●	Access to web hosting. Github account. https://github.com/ 
+●	A Text editor, Atom will be preinstalled and highly encouraged https://atom.io/ 
+●	Access to the Sketch App: https://www.sketchapp.com/ (free one month trial)
+●	Use of the Abstract plugin https://sketchapphub.com/resource/abstract/ 
+●	Personal storage either physical or cloud bases
+
+Process for Evaluation
+
+●	Assignments:          60%
+○	Weekly wireframe assignments
+○	Prototype
+○	Weekly coding assignments
+●	Participation:           10%
+●	Final Project:           30%
+
+Grading
+
+Students will be expected to complete each homework assignment and each assignment should be ready for review the following week at the beginning of class. Assignments are critical to maintaining progress and project completion. Each assignment will be graded on completion and quality. Failure to complete final project, meaning online with hosting provider, will result in automatic failure of the course. Because of the nature of course complexity and content late work will not be accepted.
+
+A
+The student’s work must reflect outstanding achievement both in quantity and quality. The work pursues concepts, techniques above and beyond the problem. The student must display exceptional attitude in critique participation, response to criticism, and professional conduct. The student’s ability to communicate and execute ideas must exhibit outstanding achievement.
+ 
+  
+
+B
+The student’s work must reflect above-average achievement both in quantity and quality. Student pursues ideas and suggestions presented in class and goes to extra effort to resolve required problems. The student must display a positive attitude in critique participation, response to criticism, and professional conduct. The student’s ability to communicate and execute ideas must exhibit above-average achievement.
+ 
+C
+The student’s work must reflect an acceptable achievement both in quantity and quality, and all work must be completed as assigned. The student must display a positive attitude in critique participation, response to criticism and professional conduct. The student should exhibit an acceptable level of ability in communication and execution of ideas.
+ 
+D
+The student’s work must reflect an average achievement both in quantity and quality, and partial work must be completed as assigned. The student displays an unsatisfactory attitude in critique participation, response to criticism and professional conduct. The student should exhibit an acceptable level of ability in communication and execution of ideas.
+ 
+F
+The student’s work and attitude reflect an unsatisfactory level of achievement both in quantity and quality. The student exhibits an unsatisfactory ability to, communicate and execute ideas and a pattern of low productivity. The student’s attendance record may be unacceptable. The student’s lack of participation in critiques, poor response to criticism, and inappropriate professional conduct will result in a failing grade.
+
+Final Project:
+
+You will need to recreate a band website, however you should not be doing any asset creation which means no logos, album covers, pictures, or anything that cannot be easily accessible through a simple Google Image search. The reason for this is you should be focused on coding not doing Graphic Design. 
+
+
+
+ 
+Progression of final project can be found here: 
+
+●	Final Project Guide: https://github.com/wsfuller/html5-css3-class
+●	Final Project Demo: https://www.williamsfuller.com/projects/deftones-site/index.html
+
+Final Project Requirements:
+
+Your site should consist of the following pages
+
+●	Homepage
+○	Requirements:
+■	HTML5 video element
+●	About
+○	Requirements:
+■	Large text bodies
+■	Importing image(s)
+■	HTML Lists
+■	HTML text tags
+●	Discography
+○	Requirements
+■	Create at least 3 albums with Cover, Title, Genre, Year, and full track listing
+●	Media
+○	Requirements
+■	Add 10 image with Lightbox Effect
+■	Embed at least 3 YouTube videos
+●	Merch
+○	Requirements
+■	Add at least 5 items in 2 different categories
+■	Implement Filtering of categories
+●	Tour Dates
+○	Requirements
+■	Create HTML Table with headers: Venue, Location, Date, Time, and Where to buy tickets
+■	Must have link outs to venue and where to buys
+
+
+
+
+
+ 
+Class Overview
+
+
+Week 1:	Introductions: Meet your classmates. Introduce yourself and tell the class a fun fact.
+Lecture: Will be introduced to the final project and course overview. Brief introduction to HTML, CSS, and JavaScript. Web standards and specifications, where to get help and various resources available. 
+Exercises: You will be introduced to Atom and plugins we will use for development. You will create a brand new site directory with .html page(s). Sketch App Demo.
+Homework: Identify the band in which you want to create a site for. 
+Read Chapter 1: Your First Look at HTML Markup. Pages 10-35.
+Read Chapter 2: Structuring Pages with Semantic Elements. Pages 37-65
+Wireframe in Sketch App:  Design Low-Fidelity Wireframes focused on content.
+Homepage, About, and Discography
+Resource links: 
+https://www.w3schools.com/css/css_intro.asp 
+https://www.w3schools.com/html/html_intro.asp
+https://www.w3schools.com/js/js_intro.asp
+https://www.w3.org/standards/webdesign/accessibility
+https://validator.w3.org/#validate_by_uri+with_options
+Week 2:	Lecture: Deep dive into HTML5 with structure, tags, layouts, text, images, and links.
+Optimizing images in Sketch for devices.
+Exercises: We will be implementing various HTML5 tags, import images, learning how to optimize images and learning about URLs and linking. (jpg, gif, png, optimal sizes for images)
+Homework: Create Final Project Directory containing all required pages and links to all pages.
+Read Chapter 3: Writing More Meaningful Markup
+Wireframe in Sketch App: Media, Merch, and Tour Dates.
+Week 3:	Lecture: CSS building blocks, working w/ style sheets, defining selectors
+Exercises:  Will be implementing CSS lecture components
+Homework: Start designing your website. You will need to take your wire frames and start designing High-Fidelity Mockups focused on brand, theme, images, fonts, colors.
+Homepage, About, and Discography pages.
+Read Chapter 7: Responsive Web Design with CSS3
+Week 4:	Lecture: Discuss custom text, layouts, grid systems
+Exercises: Understanding different ways to implement Text
+Homework: Chapter 6 Fancy Fonts with CSS 3
+Appendix A: Essential CSS. Pages 435-449
+Week 5:	Lecture: Responsive web design with mobile first development, and discuss prototyping, enhancements with CSS3, and using Sketch
+Exercises: We will be using CSS to create responsive elements and layouts.
+We will be using Sketch to create a small interactive project
+Homework: Create Sketch Prototype
+
+Week 6:	Present Prototypes
+Lecture: HTML Tables and Lists
+https://www.w3schools.com/html/html_tables.asp
+https://www.w3schools.com/html/html_lists.asp
+Homework: Code out Tour Dates and About page
+Read Chapter 5 Audio & Video.
+Week 7:	Lecture: Version control systems and using Git.
+Discuss deployment process and different protocols. HTML Video 
+Exercises: Deploy our code to a GitHub repository and work with HTML5 videos
+Homework: Code Homepage and Discography pages
+Week 8:	Lecture: Discuss JavaScript, jQuery, and web hosting
+Exercises: Install Lightbox and Filtering plugins
+Homework: Code Merch Store and and Media pages. Obtain web hosting service.
+Week 9:	Lecture: Discuss site deployment
+Exercises: We will be working on getting our sites deployed and online
+Homework: Make final adjustments to project and prepare to present for 5 - 7 minutes
+Week 10:	Present Final Projects
+
+Helpful Resources
+
+Much of the lectures and content for this course will involve utilizing the textbook. It is imperative you keep up with the reading assignments. Aside from the textbook here is a list of some very useful websites 
+
+●	CSS-Tricks 
+●	W3Schools
+●	Can I use…
+●	Ultimate CSS Gradient Generator
+●	MDN Web Docs
+●	Flexbox Guide
+●	HTML Cheat Sheet
+●	CSS3 Cheat Sheet
+●	Front End Checklist
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
